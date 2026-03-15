@@ -435,7 +435,11 @@ async def chat_with_gemini(api_key: str, mensaje: str, historial: list, tier: st
             
             if response.status_code != 200:
                 logger.error(f"Gemini API error: {response.status_code} - {response.text}")
-                return "Lo siento, hubo un error temporal. Intenta de nuevo en un momento."
+                if response.status_code == 429:
+                    return "⏳ Tu API key de Gemini ha alcanzado el límite de solicitudes. Espera 1 minuto e intenta de nuevo. (Rate limit)"
+                elif response.status_code == 401 or response.status_code == 403:
+                    return "🔑 API key inválida o expirada. Ve a Google AI Studio para verificar tu clave."
+                return "Lo siento, hubo un error temporal con Gemini. Intenta de nuevo en un momento."
             
             data = response.json()
             
