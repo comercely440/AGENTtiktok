@@ -22,7 +22,7 @@ const LandingPage = () => {
           {
             icon: MessageCircle,
             title: "1. Comenta",
-            description: "Deja un comentario en cualquier video de @bilany en TikTok"
+            description: "Deja un comentario en cualquier video de @bilanymagy en TikTok"
           },
           {
             icon: Key,
@@ -41,7 +41,7 @@ const LandingPage = () => {
         placeholder: "Quiero un video viral sobre café...",
         response: "¡Entendido! Café es oro en TikTok. Aquí tu estrategia completa:\n\n🎬 SCRIPT (45 seg):\nHook (0-3s): \"El café que tomas dice TODO de ti...\"\nValor (3-35s): Mostrar 3 tipos de café = 3 personalidades\nCTA (35-45s): \"¿Cuál eres tú? Comenta 1, 2 o 3\"\n\n📝 CAPTIONS:\n• Seguro: \"POV: Tu café revela tu personalidad ☕\"\n• Arriesgado: \"Si tomas americano, lo siento por ti 💀\"\n\n#️⃣ HASHTAGS: #CoffeeTok #TuPersonalidad #Viral\n\n💡 BONUS: Graba en la mañana, la luz natural vende más café"
       },
-      footer: "Creado por @bilany"
+      footer: "Creado por @bilanymagy"
     },
     en: {
       hero: {
@@ -56,7 +56,7 @@ const LandingPage = () => {
           {
             icon: MessageCircle,
             title: "1. Comment",
-            description: "Leave a comment on any @bilany video on TikTok"
+            description: "Leave a comment on any @bilanymagy video on TikTok"
           },
           {
             icon: Key,
@@ -75,7 +75,7 @@ const LandingPage = () => {
         placeholder: "I want a viral video about coffee...",
         response: "Got it! Coffee is gold on TikTok. Here's your complete strategy:\n\n🎬 SCRIPT (45 sec):\nHook (0-3s): \"Your coffee says EVERYTHING about you...\"\nValue (3-35s): Show 3 coffee types = 3 personalities\nCTA (35-45s): \"Which one are you? Comment 1, 2 or 3\"\n\n📝 CAPTIONS:\n• Safe: \"POV: Your coffee reveals your personality ☕\"\n• Bold: \"If you drink americano, I'm sorry for you 💀\"\n\n#️⃣ HASHTAGS: #CoffeeTok #YourPersonality #Viral\n\n💡 BONUS: Film in the morning, natural light sells more coffee"
       },
-      footer: "Created by @bilany"
+      footer: "Created by @bilanymagy"
     }
   };
 
@@ -238,7 +238,7 @@ const LandingPage = () => {
         <p className="text-[#52525B] text-sm">{t.footer}</p>
         <div className="flex justify-center gap-4 mt-4">
           <a 
-            href="https://tiktok.com/@bilany" 
+            href="https://tiktok.com/@bilanymagy" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-[#A1A1AA] hover:text-[#ff0050] transition-colors"

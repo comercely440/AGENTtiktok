@@ -538,12 +538,12 @@ async def telegram_webhook(request: Request):
             instructions = """🤖 <b>AGENTE TTK</b>
 
 🇪🇸 Para obtener tu código de acceso:
-1. Comenta en cualquier video de @bilany en TikTok
+1. Comenta en cualquier video de @bilanymagy en TikTok
 2. Escribe aquí: <i>[tu comentario] code</i>
    Ejemplo: <i>Gran video code</i>
 
 🇬🇧 To get your access code:
-1. Comment on any @bilany video on TikTok
+1. Comment on any @bilanymagy video on TikTok
 2. Write here: <i>[your comment] code</i>
    Example: <i>Great video code</i>"""
             
