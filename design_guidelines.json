@@ -1,0 +1,201 @@
+{
+  "design_system": {
+    "brand_identity": {
+      "name": "AGENTE TTK",
+      "essence": "Cyberpunk Social Tool",
+      "emotional_tone": "Electric, Fast, Exclusive, Futuristic",
+      "archetype": "Electric & Neon",
+      "theme_mode": "dark"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Plus Jakarta Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "usage": {
+        "headings": {
+          "weights": ["700", "800"],
+          "tracking": "-0.02em",
+          "line_height": "1.1"
+        },
+        "body": {
+          "weights": ["400", "500"],
+          "tracking": "0",
+          "line_height": "1.6"
+        },
+        "code": {
+          "weights": ["500"],
+          "tracking": "0.05em"
+        }
+      },
+      "installation": "IMPORTS ONLY. DO NOT INSTALL PACKAGES. Add these imports to index.css: @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Outfit:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap');"
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#0a0a0a",
+          "paper": "#121212",
+          "subtle": "#1A1A1A"
+        },
+        "primary": {
+          "DEFAULT": "#ff0050",
+          "foreground": "#FFFFFF",
+          "glow": "0 0 20px rgba(255, 0, 80, 0.5)"
+        },
+        "secondary": {
+          "DEFAULT": "#00f2ea",
+          "foreground": "#000000",
+          "glow": "0 0 20px rgba(0, 242, 234, 0.5)"
+        },
+        "accent": {
+          "purple": "#7B61FF",
+          "yellow": "#FACC15"
+        },
+        "text": {
+          "primary": "#FFFFFF",
+          "secondary": "#A1A1AA",
+          "muted": "#52525B"
+        },
+        "border": {
+          "default": "#27272A",
+          "active": "#3F3F46"
+        }
+      },
+      "gradients": {
+        "primary_to_secondary": "linear-gradient(135deg, #ff0050 0%, #00f2ea 100%)",
+        "glass": "linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)",
+        "glow_text": "-webkit-background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(135deg, #ff0050 0%, #00f2ea 100%);"
+      }
+    },
+    "spacing": {
+      "container": {
+        "padding": "1.5rem",
+        "max_width": "1200px"
+      },
+      "scale": {
+        "xs": "0.5rem",
+        "sm": "1rem",
+        "md": "2rem",
+        "lg": "4rem",
+        "xl": "8rem"
+      }
+    },
+    "layout": {
+      "grid_system": {
+        "landing": "grid-cols-1 md:grid-cols-12 gap-8",
+        "features": "grid-cols-1 md:grid-cols-3 gap-6"
+      },
+      "radius": {
+        "sm": "0.5rem",
+        "md": "1rem",
+        "lg": "1.5rem",
+        "full": "9999px"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": {
+        "default": "backdrop-filter: blur(12px); background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05);",
+        "heavy": "backdrop-filter: blur(24px); background: rgba(10, 10, 10, 0.8); border-top: 1px solid rgba(255, 255, 255, 0.1);"
+      },
+      "shadows": {
+        "neon_pink": "0 0 15px rgba(255, 0, 80, 0.3)",
+        "neon_cyan": "0 0 15px rgba(0, 242, 234, 0.3)",
+        "card": "0 8px 32px rgba(0, 0, 0, 0.4)"
+      },
+      "animation": {
+        "hover_lift": "transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1); transform: translateY(-2px);",
+        "pulse_glow": "animation: pulse-glow 2s infinite;"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, rounded caps",
+      "preferred_icons": {
+        "send": "Send",
+        "user": "User",
+        "bot": "Bot",
+        "check": "CheckCircle2",
+        "lock": "Lock",
+        "tiktok": "Music2", 
+        "sparkles": "Sparkles"
+      }
+    }
+  },
+  "component_strategies": {
+    "buttons": {
+      "primary": "bg-gradient-to-r from-[#ff0050] to-[#00f2ea] text-white font-bold rounded-full hover:opacity-90 transition-all shadow-[0_0_20px_rgba(255,0,80,0.3)]",
+      "secondary": "bg-transparent border border-[#27272A] text-white rounded-full hover:bg-[#1A1A1A] transition-all",
+      "ghost": "text-[#A1A1AA] hover:text-white transition-colors"
+    },
+    "inputs": {
+      "default": "bg-[#121212] border border-[#27272A] text-white rounded-xl focus:border-[#ff0050] focus:ring-1 focus:ring-[#ff0050] transition-all placeholder:text-[#52525B]",
+      "code_input": "font-mono text-center text-2xl tracking-[0.5em] bg-[#121212] border border-[#27272A] rounded-xl focus:border-[#00f2ea] focus:shadow-[0_0_15px_rgba(0,242,234,0.2)]"
+    },
+    "cards": {
+      "glass": "bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6",
+      "solid": "bg-[#121212] border border-[#27272A] rounded-2xl p-6 hover:border-[#3F3F46] transition-colors"
+    },
+    "chat": {
+      "container": "flex flex-col h-[calc(100vh-80px)] bg-[#0a0a0a]",
+      "bubble_user": "bg-[#ff0050] text-white rounded-2xl rounded-tr-sm p-4 max-w-[80%] self-end",
+      "bubble_bot": "bg-[#1A1A1A] text-white border border-[#27272A] rounded-2xl rounded-tl-sm p-4 max-w-[80%] self-start"
+    }
+  },
+  "page_specific_guidelines": {
+    "landing_page": {
+      "hero_section": {
+        "layout": "Centered text with glowing background effects",
+        "headline": "Unlock the Power of TikTok Intelligence",
+        "cta": "Get Access Now"
+      },
+      "how_it_works": {
+        "layout": "3-step horizontal cards with icons",
+        "steps": [
+          {"title": "Comment", "icon": "MessageCircle", "desc": "Comment on @bilany's video"},
+          {"title": "Get Code", "icon": "Key", "desc": "Send comment to Telegram bot"},
+          {"title": "Activate", "icon": "Zap", "desc": "Enter code & Gemini API Key"}
+        ]
+      }
+    },
+    "activation_page": {
+      "layout": "Centered card with glass effect",
+      "elements": "6-digit code input, Gemini API Key input, 'Activate' button"
+    },
+    "chat_page": {
+      "layout": "Full height conversational interface",
+      "header": "Status indicator (24h timer), Tier Badge",
+      "input_area": "Fixed bottom, glassmorphism background"
+    },
+    "admin_page": {
+      "layout": "Dashboard table view",
+      "table_style": "Shadcn Table with dark mode customization. Status badges (Pending/Verified/Rejected)"
+    }
+  },
+  "images": {
+    "sources": [
+      {
+        "category": "hero_bg",
+        "url": "https://images.unsplash.com/photo-1764258560078-fe9909b3da5c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwYWklMjBjaGF0JTIwaW50ZXJmYWNlJTIwbmVvbiUyMGRhcmslMjBtb2RlfGVufDB8fHx8MTc3MzYxMDc2OHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract Neon Background"
+      },
+      {
+        "category": "creator_vibe",
+        "url": "https://images.unsplash.com/photo-1601561956009-2537dfe81266?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHx0aWt0b2slMjBjb250ZW50JTIwY3JlYXRvciUyMGZpbG1pbmclMjB3aXRoJTIwcmluZyUyMGxpZ2h0fGVufDB8fHx8MTc3MzYxMDc2OHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Content Creator"
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast_check": "Ensure pink/cyan text is only used on very dark backgrounds. Use white for main reading text.",
+    "focus_states": "Visible focus rings in neon cyan (#00f2ea).",
+    "motion": "Respect prefers-reduced-motion."
+  },
+  "universal_guidelines": [
+    "Always use the dark theme classes provided in tailwind.config.js",
+    "Do not use gradients for text if it compromises readability",
+    "Ensure all interactive elements have hover/active states",
+    "Use 'sonner' for all toast notifications",
+    "Add 'data-testid' to all interactive elements"
+  ]
+}
